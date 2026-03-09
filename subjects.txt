@@ -2,4 +2,3 @@ maths
 english
 swahili
 science
-religious studies
