@@ -1,0 +1,4 @@
+ai
+machine learning
+web development
+qa
